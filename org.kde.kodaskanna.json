@@ -33,8 +33,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/zxing-cpp/zxing-cpp/archive/v2.3.0.tar.gz",
-                    "sha256": "64e4139103fdbc57752698ee15b5f0b0f7af9a0331ecbdc492047e0772c417ba",
+                    "url": "https://github.com/zxing-cpp/zxing-cpp/archive/v3.2.2.tar.gz",
+                    "sha256": "0eedf11b78ec465538c5b168b27fcfcdf702cf6b554e054c8127ceeb7f97f503",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 101246,
@@ -53,8 +53,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/unstable/kodaskanna/0.2.3/src/kodaskanna-0.2.3.tar.xz",
-                    "sha256": "fcc67d03d233ef987d966907746f04641083a87d42d6ce78d06af95ccd8903cd",
+                    "url": "https://download.kde.org/unstable/kodaskanna/0.2.4/src/kodaskanna-0.2.4.tar.xz",
+                    "sha256": "e41be9e1ac37fe4af27a3a2478e6365bdd06334b93f904cf1f059d86e7d81ef3",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 375753,
